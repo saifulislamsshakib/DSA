@@ -15,25 +15,21 @@ console.log(findMax([12, 45, 7, 89, 23]));
 // Time Complexity: $O(n)$
 // Space Complexity: $O(1)$
 
-function calculateSumAndAverage(arr) {
+function calculateAverage(arr) {
+  if (arr.length === 0) return 0;
+
   let sum = 0;
 
   for (let i = 0; i < arr.length; i++) {
     sum += arr[i];
   }
 
-  let average = arr.length > 0 ? sum / arr.length : 0;
+  let average = sum / arr.length;
 
-  return {
-    sum: sum,
-    average: average,
-  };
+  return average;
 }
 
-// Example
-const numbers = [10, 20, 30, 40, 50];
+// Function call
+let numbers = [10, 20, 30, 40, 50];
 
-const result = calculateSumAndAverage(numbers);
-
-console.log("Sum:", result.sum);
-console.log("Average:", result.average);
+console.log("Average:", calculateAverage(numbers));
