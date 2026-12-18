@@ -28,3 +28,13 @@ let numbers = [10, 20, 30, 40, 50];
 
 let find40 = numbers.find((number) => number > 30);
 console.log(find40);
+
+let students = [
+  { id: 1, name: "Rahim", age: 17 },
+  { id: 2, name: "Karim", age: 21 },
+  { id: 3, name: "Mehedi", age: 25 },
+  { id: 4, name: "Hasan", age: 19 },
+];
+
+let name = students.find((student) => student.name === "Mehedi");
+console.log(name);
