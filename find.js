@@ -38,3 +38,13 @@ let students = [
 
 let name = students.find((student) => student.name === "Mehedi");
 console.log(name);
+
+let products = [
+  { id: 1, name: "Laptop", price: 50000 },
+  { id: 2, name: "Mobile", price: 20000 },
+  { id: 3, name: "Mouse", price: 500 },
+  { id: 4, name: "Keyboard", price: 1500 },
+];
+
+let id = products.find((product) => product.id === 3);
+console.log(id);
