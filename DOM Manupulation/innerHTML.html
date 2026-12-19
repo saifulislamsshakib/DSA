@@ -7,32 +7,28 @@
   </head>
   <body>
     <div id="demo"></div>
+    <p id="message">Old Message</p>
 
+    <div id="container"></div>
+
+    <div id="profile">
+      <h2 id="name">Old Name</h2>
+      <p id="description">Old Description</p>
+    </div>
     <script>
       let demo = document.querySelector("#demo");
 
       demo.innerHTML = "<h2>Hello Student</h2>";
-    </script>
-  </body>
-</html>
 
-<!-- Browser Output:
-Hello Student
-এখানে একটি নতুন h2 Element তৈরি হয়েছে। -->
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body>
-    <div id="demo"></div>
+      let message = document.getElementById("message");
+      message.textContent = "Welcome to JavaScript DOM";
 
-    <script>
-      let demo = document.querySelector("#demo");
-
-      demo.innerHTML = "<h2>Hello Student</h2>";
+      let con = document.getElementById("container");
+      con.innerHTML = "<h2>My First Heading</h2>" + "<p>I am learning DOM</p>";
+      let oldName = document.getElementById("name");
+      oldName.textContent = "Mehedi Hasan";
+      let oldDe = document.getElementById("description");
+      oldDe.textContent = "Full Stack Developer";
     </script>
   </body>
 </html>
