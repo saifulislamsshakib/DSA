@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="title">My Website</h1>
+    <p class="description">Old Description</p>
+
+    <h2>First Heading</h2>
+    <h2>Second Heading</h2>
+
+    <p id="demo"></p>
+
+    <script>
+      let title = document.querySelector("#title");
+      title.textContent = "My First Website";
+
+      let description = document.querySelector(".description");
+      description.textContent = "Learning JavaScript DOM";
+
+      let textt3 = document.querySelector("h2");
+      textt3.textContent = "heading change";
+
+      let demo = document.querySelector("#demo");
+
+      demo.textContent = "Welcome to JavaScript";
+    </script>
+  </body>
+</html>
