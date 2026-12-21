@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="btn">Click Me</button>
+    <p id="btnn">normal the UI</p>
+    <button id="bac">Back Me</button>
+
+    <h1 id="count">0</h1>
+
+    <button id="increase">Increase</button>
+    <button id="decrease">Decrease</button>
+    <button id="reset">Reset</button>
+
+    <script>
+      let count = 0;
+      let countDisplay = document.getElementById("count");
+      let increase = document.getElementById("increase");
+      let decrease = document.getElementById("decrease");
+      let reset = document.getElementById("reset");
+
+      increase.addEventListener("click", function () {
+        count = count + 1;
+        countDisplay.textContent = count;
+      });
+      decrease.addEventListener("click", function () {
+        count = count - 1;
+        countDisplay.textContent = count;
+      });
+      reset.addEventListener("click", function () {
+        count = 0;
+        countDisplay.textContent = count;
+      });
+
+      let chnageClick = document.querySelector("#btn");
+      let changeTxt = document.getElementById("btnn");
+      chnageClick.addEventListener("click", function () {
+        changeTxt.textContent = "You change the UI";
+        changeTxt.style.backgroundColor = "blue";
+      });
+
+      let backClick = document.getElementById("bac");
+      backClick.addEventListener("click", function () {
+        changeTxt.textContent = "normal the UI";
+        changeTxt.style.backgroundColor = "White";
+      });
+    </script>
+  </body>
+</html>
