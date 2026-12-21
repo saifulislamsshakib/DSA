@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 1 -->
+    <input type="text" id="name" />
+    <button id="btn">Show Name</button>
+    <p id="showname"></p>
+    <!-- 2 -->
+    <input type="text" id="message" />
+    <h2 id="output"></h2>
+
+    <!-- 3 -->
+
+    <form id="registerForm">
+      <input type="text" id="username" />
+      <button type="submit">Register</button>
+    </form>
+
+    <script>
+      // 1
+      let name = document.getElementById("name");
+      let btn = document.getElementById("btn");
+      let showname = document.getElementById("showname");
+      btn.addEventListener("click", function () {
+        showname.textContent = name.value;
+      });
+      //   2
+      let message = document.getElementById("message");
+
+      let output = document.getElementById("output");
+
+      message.addEventListener("input", function () {
+        output.textContent = message.value;
+      });
+
+      //   3
+      let registerForm = document.getElementById("registerForm");
+      let username = document.getElementById("username");
+
+      registerForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        console.log("Registration Successful");
+
+        console.log(username.value);
+      });
+    </script>
+  </body>
+</html>
