@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form id="registerForm">
+      <input type="text" id="username" placeholder="Enter Name" />
+
+      <input type="email" id="email" placeholder="Enter Email" />
+
+      <input type="password" id="password" placeholder="Enter Password" />
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+      let registerForm = document.getElementById("registerForm");
+
+      let username = document.getElementById("username");
+      let email = document.getElementById("email");
+      let password = document.getElementById("password");
+
+      let message = document.getElementById("message");
+
+      registerForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (username.value.trim() === "") {
+          message.textContent = "Name is required";
+        } else if (email.value.trim() === "") {
+          message.textContent = "Email is required";
+        } else if (password.value.length < 6) {
+          message.textContent = "Password must be at least 6 characters";
+        } else {
+          message.textContent = "Registration Successful";
+        }
+      });
+    </script>
+  </body>
+</html>
