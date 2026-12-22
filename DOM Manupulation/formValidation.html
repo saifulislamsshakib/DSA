@@ -11,19 +11,54 @@
 
       <input type="email" id="email" placeholder="Enter Email" />
 
-      <input type="password" id="password" placeholder="Enter Password" />
+      <input type="password" id="password1" placeholder="Enter Password" />
 
       <button type="submit">Register</button>
     </form>
 
     <p id="message"></p>
 
+    <form id="studentForm">
+      <input
+        type="text"
+        id="studentName"
+        placeholder="Entrer your Student Name"
+      />
+
+      <input type="number" id="age" placeholder="Entrer your Age" />
+
+      <input type="password" id="password" placeholder="Entrer your Password" />
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="result"></p>
+
     <script>
+      let studentForm = document.getElementById("studentForm");
+      let studentName = document.getElementById("studentName");
+      let age = document.getElementById("age");
+      let password = document.getElementById("password");
+      let result = document.getElementById("result");
+
+      studentForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        if (studentName.value.trim() === "") {
+          result.textContent = "Name is required";
+        } else if (age.value === "" || Number(age.value) < 18) {
+          result.textContent = "You must be 18 or older";
+        } else if (password.value.length < 8) {
+          result.textContent = "Password is too short";
+        } else {
+          result.textContent = "Registration Successful";
+        }
+      });
+
       let registerForm = document.getElementById("registerForm");
 
       let username = document.getElementById("username");
       let email = document.getElementById("email");
-      let password = document.getElementById("password");
+      let password1 = document.getElementById("password1");
 
       let message = document.getElementById("message");
 

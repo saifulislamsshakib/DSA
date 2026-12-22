@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="" id="studentform">
+      <h1>Student Registration</h1>
+      <p>Project Preview:</p>
+      <div>
+        <label for="">Student Name</label>
+        <input type="text" id="studentname" placeholder="Enter your name" />
+      </div>
+      <div>
+        <label for="">Student Email</label>
+        <input type="email" id="email" placeholder="Enter your email" />
+      </div>
+      <div>
+        <label for="">Age</label>
+        <input type="number" id="age" placeholder="Enter your age" />
+      </div>
+      <div>
+        <label for="">Passwod</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Minimum 8 characters"
+        />
+      </div>
+      <div>
+        <button type="submit">Register</button>
+      </div>
+    </form>
+    <h3 id="message"></h3>
+
+    <script>
+      let studentform = document.getElementById("studentform");
+      let studentname = document.getElementById("studentname");
+      let age = document.getElementById("age");
+      let email = document.getElementById("email");
+      let password = document.getElementById("password");
+      let message = document.getElementById("message");
+
+      studentform.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        let error = [];
+
+        if (studentname.value.trim() === "") {
+          error.push("Student name is required");
+        }
+        if (email.value.trim() === "") {
+          error.push("Student email required");
+        } else if (!email.value.includes("@")) {
+          error.push("Please enter a valid email");
+        }
+
+        if (age.value === "" || Number(age.value) < 18) {
+          error.push("You must be 18 or older");
+        }
+
+        if (password.value.length < 8) {
+          error.push("Password must be at least 8 characters");
+        }
+
+        if (error.length > 0) {
+          message.innerHTML = error.join("<br>");
+        } else {
+          message.textContent = "Registration Successful";
+        }
+      });
+    </script>
+  </body>
+</html>
