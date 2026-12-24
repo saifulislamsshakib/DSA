@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Information Saver</title>
+  </head>
+  <body>
+    <h1>User Information Saver</h1>
+
+    <form id="userForm">
+      <input type="text" id="username" placeholder="Enter Name" required />
+
+      <input type="email" id="email" placeholder="Enter Email" required />
+
+      <input type="text" id="country" placeholder="Enter Country" required />
+
+      <button type="submit">Save Information</button>
+    </form>
+
+    <div>
+      <h2>Saved Information</h2>
+
+      <p id="displayName"></p>
+      <p id="displayEmail"></p>
+      <p id="displayCountry"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
